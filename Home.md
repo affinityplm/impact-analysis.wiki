@@ -1,10 +1,14 @@
 Welcome to the impact-analysis wiki!
 
-# Initial Installation:  
-[Install Default Services](https://github.com/kdehal/impact-analysis/wiki/Install-Default-Services)  
-[Configure services for your environment](https://github.com/kdehal/impact-analysis/wiki/Configure-services-for-your-environment)  
-[Initial Configuration of WTParts for Impact-analysis](https://github.com/kdehal/impact-analysis/wiki/Add-Windchill-Attributes-for-WTParts)  
-[Create Impact Records](https://github.com/kdehal/impact-analysis/wiki/Creating-Impact-Records)
+the impact analysis tool is an application that records all the dependencies between your engineering data. For example, it records the drawings needed for welding procedure, or the sub components needed to assemble an installation.
+There are three parts to the installation  
+1. setting up the software  
+[Install Default Services](https://github.com/affinityplm/impact-analysis/wiki/Install-Default-Services)  
+[Configure services for your environment](https://github.com/affinityplm/impact-analysis/wiki/Configure-services-for-your-environment)
+2. updating your windchill objects to interact with the impact analysis tool  
+[Initial Configuration of WTParts for Impact-analysis](https://github.com/affinityplm/impact-analysis/wiki/Add-Windchill-Attributes-for-WTParts) 
+3. setting up your windchill system to automatically record dependencies during release  
+[Create Impact Records](https://github.com/affinityplm/impact-analysis/wiki/Creating-Impact-Records)  
 
 # Advanced Installation
 Configure Windchill to automatically generate Impact Records on release  
