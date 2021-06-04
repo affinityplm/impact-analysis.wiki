@@ -11,9 +11,6 @@ There are three parts to the installation
 [Create Impact Records](https://github.com/affinityplm/impact-analysis/wiki/Creating-Impact-Records)  
 
 # Advanced Installation
-Configure Windchill to automatically generate Impact Records on release  
-[Add workflow to Windchill to automatically update Impact Analysis records](https://github.com/kdehal/impact-analysis/wiki/Add-workflow-to-Windchill-to-automatically-update-Impact-Analysis-records)  
-
 Configure WTDocuments for Impact-Analysis
 
 
