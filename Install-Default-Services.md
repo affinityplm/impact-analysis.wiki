@@ -22,13 +22,15 @@ chmod +x install.sh
 ```
 
 4. update the **database-credentials.txt** file with username and password you want to use with your MongoDatabase  
+_once the installation is done you can delete the database-credentials.txt file_
 the format will be the following:  
 ```
 username=MongoUsername  
 password=MongoPassword  
 ```
 
-5. update the **windchill-credentials.txt** file with the username and password of the account you want to use to connect to the Windchill Application.    
+5. update the **windchill-credentials.txt** file with the username and password of the account you want to use to connect to the Windchill Application.  
+_once the installation is done you can delete the windchill-credentials.txt file_
 the format will be the following:  
 ```
 username=WindchillUsername  
