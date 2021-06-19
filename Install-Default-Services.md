@@ -5,6 +5,7 @@ Tested OS: Ubuntu and Windows 10
 _I have been testing with aws EC2 instances_
 
 1a. configure the hostname of the server:(for the rest of the guide, I'll be using impact.affinityplm.com)  
+_Make sure other computers on your network can reach this computer through by the hostname_  
 ```
 sudo hostnamectl set-hostname impact.affinityplm.com
 ```
