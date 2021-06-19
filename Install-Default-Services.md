@@ -1,4 +1,5 @@
-0. Supported OS: Ubuntu  
+0. Supported OS: the impact-analysis tool can be installed on any operating system that supports docker swarm.  
+Tested OS: Ubuntu and Windows 10  
   
 1. Get a server, it could be a physical machine, or a virtual machine.
 _I have been testing with aws EC2 instances_
