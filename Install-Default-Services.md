@@ -30,7 +30,7 @@ password=MongoPassword
 ```
 
 5. update the **windchill-credentials.txt** file with the username and password of the account you want to use to connect to the Windchill Application.  
-_once the installation is done you can delete the windchill-credentials.txt file_
+_once the installation is done you can delete the windchill-credentials.txt file_  
 the format will be the following:  
 ```
 username=WindchillUsername  
@@ -53,5 +53,5 @@ for example:
 ```
 
 6. After a few minutes test if the installation was successful, go to:  
-frontend service: http://impact.affinityplm.com:3000  ![](https://www.affinityplm.com/wp-content/uploads/2021/05/impactFrontEnd.png)  
-backend service: http://impact.affinityplm.com:8000  ![](https://www.affinityplm.com/wp-content/uploads/2021/05/impactBackend.png)
+frontend service: https://impact.affinityplm.com  ![](https://www.affinityplm.com/wp-content/uploads/2021/05/impactFrontEnd.png)  
+backend service: https://impact.affinityplm.com:8443  ![](https://www.affinityplm.com/wp-content/uploads/2021/05/impactBackend.png)
