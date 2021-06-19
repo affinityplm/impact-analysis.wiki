@@ -1,6 +1,7 @@
 Welcome to the impact-analysis wiki!
 
-the impact analysis tool is an application that records all the dependencies between your engineering data. For example, it records the drawings needed for welding procedure, or the sub components needed to assemble an installation.
+the impact analysis tool is an application that records all the dependencies between your engineering data. For example, it records the drawings needed for welding procedure, or the sub components needed to assemble an installation.  
+Once you have a record of all the dependencies, the impact-analysis tool can easily let you know the status of upstream and downstream data.   
 There are three parts to the installation  
 1. setting up the software  
 [Install Default Services](https://github.com/affinityplm/impact-analysis/wiki/Install-Default-Services)  
