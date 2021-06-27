@@ -1,5 +1,5 @@
-The Impact Analysis tool has been per-configured with an Impact Template for engineering designs (see understanding Impact Templates) 
-The Engineering Design template lets the Impact Analysis tool understand that an assembly depends on the its sub-components and sub-assemblies  
+The Impact Analysis tool has been per-configured with an Impact Template for engineering designs (see understanding Impact Templates).  
+The Engineering Design template lets the Impact Analysis tool understand that an assembly depends on the its sub-components and sub-assemblies.  
 _If the sub-component changes, then the parent assembly might be impacted_  
 
 In order to use the Engineering Designs Impact Template, we need to add an attribute to Windchill's wtparts.  
@@ -25,11 +25,3 @@ Value:
 ```
 "http://impact.affinityplm.com/?direction=downstreamimpact&objectType=PART&number="+number+"&revision="+revision
 ```  
-
-
-
-
-
-
-
-``` 
