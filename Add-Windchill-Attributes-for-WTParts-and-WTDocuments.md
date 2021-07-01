@@ -1,9 +1,9 @@
-The Impact Analysis tool has been per-configured with an Impact Template for engineering designs and an Impact Template for engineering procedures (see understanding Impact Templates).  
+The Impact Analysis tool has been per-configured with an Impact Template for engineering designs and an Impact Template for manufacturing procedures (see understanding Impact Templates).  
 
 The Engineering Design template lets the Impact Analysis tool understand that an assembly depends on the its sub-components and sub-assemblies.  
 _If the sub-component changes, then the parent assembly might be impacted_  
 
-The Engineering Procedure template lets the Impact Analysis tool understand that a procedure depends on the its related documents and wtparts.  
+The Manufacturing Procedure template lets the Impact Analysis tool understand that a procedure depends on the its related documents and wtparts.  
 _If the reference document changes, then the procedure might be impacted_  
 
 In order to use these Impact Templates, we need to add an attribute to Windchill's WTParts and WTDocuments.  
@@ -11,7 +11,7 @@ In order to use these Impact Templates, we need to add an attribute to Windchill
 # 1. Create the enumeration:  
 Create an enumeration called ImpactTemplate,  
 add an entry with an Internal Value of "EngineeringDesign" and Display Value of "Engineering Design",  
-add an entry with an Internal Value of "EngineeringProcedure" and Display Value of "Engineering Procedure".  
+add an entry with an Internal Value of "ManufacturingProcedure" and Display Value of "Manufacturing Procedure".  
 
 ![](https://www.affinityplm.com/wp-content/uploads/2021/05/Global_Enumeration.png)  
 
