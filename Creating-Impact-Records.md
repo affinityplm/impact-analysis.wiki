@@ -11,7 +11,7 @@ Impact Records can be generated manually or automatically. For initial testing, 
 
 # 1. Manual Method  
 This method is good for testing  
-_make sure that you have populated the Impact Template attribute on any part or document you will test, or else you will get an error message letting you that the Impact Template hasn't been assigned._
+_make sure that you have populated the Impact Template attribute on any part or document you will test, or else you will get an error message letting you that the Impact Template hasn't been assigned._  
 Just replace <part number> and <part revision> with the respective number and revision
 ```
 https://impact.affinityplm.com:8443/Windchill/extractImpactInfo/PART/<part number>/<part revision>
@@ -19,7 +19,7 @@ https://impact.affinityplm.com:8443/Windchill/extractImpactInfo/DOCUMENT/<docume
 ```
 
 # 2. Use Calculated Attribute  
-This method is also good for testing
+This method is also good for testing, and more convenient than the Manual Method.
 
 Set this to only be visible in the More Information layout.  
 
