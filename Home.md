@@ -11,8 +11,8 @@ There are three parts to the installation
 3. setting up your windchill system to automatically record dependencies during release  
 [Create Impact Records](https://github.com/affinityplm/impact-analysis/wiki/Creating-Impact-Records)  
 
-# Advanced Installation
-Configure WTDocuments for Impact-Analysis
+# Advanced Topics
+[Understanding Impact Templates](https://github.com/affinityplm/impact-analysis/wiki/Understanding-Impact-Templates)
 
 
 
