@@ -1,4 +1,4 @@
-The Impact Analysis tool has been per-configured with an Impact Template for engineering designs and an Impact Template for manufacturing procedures (see understanding Impact Templates).  
+The Impact Analysis tool has been per-configured with an Impact Template for engineering designs and an Impact Template for manufacturing procedures ([see Understanding Impact Templates](https://github.com/affinityplm/impact-analysis/wiki/Understanding-Impact-Templates)).  
 
 The Engineering Design template lets the Impact Analysis tool understand that an assembly depends on the its sub-components and sub-assemblies.  
 _If the sub-component changes, then the parent assembly might be impacted_  
