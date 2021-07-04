@@ -5,6 +5,7 @@ Take the following file and add it to the <Windchill Home>/tasks/affinityplm fol
 
 
 
-When done, it should look like this:  
+When done, it should look like this:   
+(add image here)  
 
 All done, no need to restart InfoEngine Tasks are immediately usable.  
