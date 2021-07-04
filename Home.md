@@ -5,7 +5,7 @@ Once you have a record of all the dependencies, the impact-analysis tool can eas
 There are three parts to the installation  
 1. setting up the software  
 [Install Default Services](https://github.com/affinityplm/impact-analysis/wiki/Install-Default-Services)  
-[Configure services for your environment](https://github.com/affinityplm/impact-analysis/wiki/Configure-services-for-your-environment)
+[Configure services for your environment](https://github.com/affinityplm/impact-analysis/wiki/Configure-services-for-your-environment)  
 [Add InfoEngine Task](https://github.com/affinityplm/impact-analysis/wiki/Add-InfoEngine-Task)  
 2. updating your windchill objects to interact with the impact analysis tool  
 [Initial Configuration of WTParts and WTDocuments for Impact-analysis](https://github.com/affinityplm/impact-analysis/wiki/Add-Windchill-Attributes-for-WTParts-and-WTDocuments) 
