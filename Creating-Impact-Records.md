@@ -50,7 +50,7 @@ xconfmanager -s impact.server=https://impact.affinityplm.com:8443 -t codebase/wt
 Import the following workflow  
 
 Update the lifecycle template to use the new workflow whenever the state changes   
-(add image)
+![](https://www.affinityplm.com/wp-content/uploads/2021/07/lifecycle.png)  
 
 # 4. promotion based workflow  
 
