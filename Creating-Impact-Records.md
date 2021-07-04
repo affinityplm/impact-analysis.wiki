@@ -53,7 +53,8 @@ Update the lifecycle template to use the new workflow whenever the state changes
 ![](https://www.affinityplm.com/wp-content/uploads/2021/07/lifecycle.png)  
 
 # 4. promotion based workflow  
-
+(Coming Soon)  
 # 5. Change Noticed based workflow  
-
-# 6. listener
+(Coming Soon)  
+# 6. listener  
+(Coming Soon)  
